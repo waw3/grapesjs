@@ -66,9 +66,9 @@
     "editor"
   ],
   "scripts": {
-    "build": "./node_modules/.bin/grunt build",
-    "build:fonts": "./node_modules/.bin/grunt build:fonts",
+    "build": "node init && ./node_modules/.bin/grunt build",
+    "build:fonts": "node init && ./node_modules/.bin/grunt build:fonts",
     "test": "./node_modules/.bin/grunt test",
-    "start": "./node_modules/.bin/grunt dev"
+    "start": "node init && ./node_modules/.bin/grunt dev"
   }
 }
