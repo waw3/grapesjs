@@ -1,7 +1,7 @@
 {
   "name": "grapesjs",
   "description": "Open source Web Template Editor",
-  "version": "0.4.2",
+  "version": "0.4.5",
   "author": "Artur Arseniev",
   "license": "BSD-3-Clause",
   "homepage": "http://grapesjs.com",
@@ -66,9 +66,9 @@
     "editor"
   ],
   "scripts": {
-    "build": "./node_modules/.bin/grunt build",
-    "build:fonts": "./node_modules/.bin/grunt build:fonts",
+    "build": "node init && ./node_modules/.bin/grunt build",
+    "build:fonts": "node init && ./node_modules/.bin/grunt build:fonts",
     "test": "./node_modules/.bin/grunt test",
-    "start": "./node_modules/.bin/grunt dev"
+    "start": "node init && ./node_modules/.bin/grunt dev"
   }
 }
